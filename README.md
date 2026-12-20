@@ -1,0 +1,1 @@
+znamenke.m uzima podatke iz azip i dzip, stvara potrebne tenzore, uzima testne primjere i metodom HOSVD-a stvara potrebne matrice te traži najmanju razliku tih matrica i uzete testne matrice te na taj način predviđa koji je broj na slici
